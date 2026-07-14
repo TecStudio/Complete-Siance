@@ -1,0 +1,19 @@
+{
+  "SC-2D4C13969826D0B96B9EADCC": {
+    "key": "SC-2D4C13969826D0B96B9EADCC",
+    "username": "DAINOO",
+    "plan": "free",
+    "createdAt": 1779995878917,
+    "gumroadLicense": null,
+    "usage": {
+      "window5hr": {
+        "count": 13,
+        "windowStart": 1779995878917
+      },
+      "weekly": {
+        "count": 13,
+        "weekStart": 1779595200000
+      }
+    }
+  }
+}

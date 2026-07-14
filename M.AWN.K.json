@@ -1,0 +1,250 @@
+[
+  {
+    "id": "awk_001",
+    "filters": {
+      "topic": "math",
+      "subtopic": "arithmetic",
+      "keywords": [
+        "la",
+        "suma",
+        "es",
+        "una",
+        "operacion",
+        "matematica"
+      ],
+      "context": [
+        "educational",
+        "general"
+      ],
+      "language": [
+        "es",
+        "en"
+      ]
+    },
+    "metadata": {
+      "created_at": "2026-04-29",
+      "priority": 1,
+      "language": "es",
+      "type": "definition",
+      "context": "educational"
+    },
+    "encrypted_content": "N2P2$N2P2$_SPACE_$SI1$L2$PH1$N2P2$_SPACE_$E1$SI1$_SPACE_$L2$SI1$N2P2$_SPACE_$SI1$N2P2$E1$SH1$N2P2$IM$SH1$SI1$SI1$_SPACE_$PH1$N2P2$E1$E1$PH1$N2P2$E1$SH1$IM$N2P2$_SPACE_$E1$N2P2$SI1$SH1$IM$N2P2$_SPACE_$F6$L2$E1$_SPACE_$IM$SI1$PH1$E1$SH1$SI1$N2P2$_SPACE_$#$SI1$SI1$_SPACE_$SI1$_SPACE_$PH1$N2P2$SI1$_SPACE_$SI1$L2$PH1$E1$SH1$SI1$SI1$_SPACE_$N2P2$N2P2$SH1$N2P2$_SPACE_$SI1$E1$E1$E1$SI1$E1$SH1$_SPACE_$L2$SI1$_SPACE_$E1$SI1$E1$N2P2$N2P2"
+  },
+  {
+    "id": "awk_002",
+    "filters": {
+      "topic": "math",
+      "subtopic": "arithmetic",
+      "keywords": [
+        "la",
+        "resta",
+        "calcula",
+        "la",
+        "diferencia",
+        "entre"
+      ],
+      "context": [
+        "educational",
+        "general"
+      ],
+      "language": [
+        "es",
+        "en"
+      ]
+    },
+    "metadata": {
+      "created_at": "2026-04-29",
+      "priority": 1,
+      "language": "es",
+      "type": "definition",
+      "context": "educational"
+    },
+    "encrypted_content": "N2P2$N2P2$_SPACE_$SH1$E1$SI1$E1$N2P2$_SPACE_$IM$N2P2$N2P2$IM$L2$N2P2$N2P2$_SPACE_$N2P2$N2P2$_SPACE_$#$SH1$SH1$E1$SH1$E1$SI1$IM$SH1$N2P2$_SPACE_$E1$SI1$E1$SH1$E1$_SPACE_$#$SI1$SI1$_SPACE_$SI1$L2$PH1$E1$SH1$SI1$SI1$_SPACE_$F6$L2$SH1$E1$N2P2$SI1$#$SI1$_SPACE_$E1$N2P2$_SPACE_$SI1$L2$SI1$E1$SH1$N2P2$E1$SI1$#$SI1$_SPACE_$#$E1$N2P2$_SPACE_$PH1$SH1$SI1$L2$E1$SI1$#$SI1"
+  },
+  {
+    "id": "awk_003",
+    "filters": {
+      "topic": "math",
+      "subtopic": "arithmetic",
+      "keywords": [
+        "la",
+        "multiplicacion",
+        "suma",
+        "un",
+        "numero",
+        "tantas"
+      ],
+      "context": [
+        "educational",
+        "general"
+      ],
+      "language": [
+        "es",
+        "en"
+      ]
+    },
+    "metadata": {
+      "created_at": "2026-04-29",
+      "priority": 1,
+      "language": "es",
+      "type": "definition",
+      "context": "educational"
+    },
+    "encrypted_content": "N2P2$N2P2$_SPACE_$PH1$L2$N2P2$E1$SH1$N2P2$N2P2$SH1$IM$N2P2$IM$SH1$SI1$SI1$_SPACE_$SI1$L2$PH1$N2P2$_SPACE_$L2$SI1$_SPACE_$SI1$L2$PH1$E1$SH1$SI1$_SPACE_$E1$N2P2$SI1$E1$N2P2$SI1$_SPACE_$S2$E1$IM$E1$SI1$_SPACE_$IM$SI1$PH1$SI1$_SPACE_$SH1$SI1$#$SH1$IM$N2P2$_SPACE_$E1$N2P2$_SPACE_$PH1$L2$N2P2$E1$SH1$N2P2$N2P2$SH1$IM$N2P2$#$SI1$SH1"
+  },
+  {
+    "id": "awk_004",
+    "filters": {
+      "topic": "science",
+      "subtopic": "chemistry",
+      "keywords": [
+        "el",
+        "agua",
+        "es",
+        "una",
+        "sustancia",
+        "compuesta"
+      ],
+      "context": [
+        "educational",
+        "general"
+      ],
+      "language": [
+        "es",
+        "en"
+      ]
+    },
+    "metadata": {
+      "created_at": "2026-04-29",
+      "priority": 1,
+      "language": "es",
+      "type": "definition",
+      "context": "educational"
+    },
+    "encrypted_content": "E1$N2P2$_SPACE_$N2P2$PH1$L2$N2P2$_SPACE_$E1$SI1$_SPACE_$L2$SI1$N2P2$_SPACE_$SI1$L2$SI1$E1$N2P2$SI1$IM$SH1$N2P2$_SPACE_$IM$SI1$PH1$N2P2$L2$E1$SI1$E1$N2P2$_SPACE_$N2P2$SI1$SH1$_SPACE_$#$SI1$SI1$_SPACE_$N2P2$E1$SI1$PH1$SI1$SI1$_SPACE_$#$E1$_SPACE_$N2P2$SH1$#$SH1$SI1$PH1$E1$SI1$SI1$_SPACE_$IM$_SPACE_$L2$SI1$SI1$_SPACE_$#$E1$_SPACE_$SI1$H0C$SH1$PH1$E1$SI1$SI1$_SPACE_$N2P2$SI1"
+  },
+  {
+    "id": "awk_005",
+    "filters": {
+      "topic": "science",
+      "subtopic": "physics",
+      "keywords": [
+        "la",
+        "gravedad",
+        "es",
+        "una",
+        "fuerza",
+        "que"
+      ],
+      "context": [
+        "educational",
+        "general"
+      ],
+      "language": [
+        "es",
+        "en"
+      ]
+    },
+    "metadata": {
+      "created_at": "2026-04-29",
+      "priority": 1,
+      "language": "es",
+      "type": "definition",
+      "context": "educational"
+    },
+    "encrypted_content": "N2P2$N2P2$_SPACE_$PH1$SH1$N2P2$S2$E1$#$N2P2$#$_SPACE_$E1$SI1$_SPACE_$L2$SI1$N2P2$_SPACE_$SH1$L2$E1$SH1$@$N2P2$_SPACE_$F6$L2$E1$_SPACE_$N2P2$E1$SH1$N2P2$E1$_SPACE_$N2P2$SI1$SI1$_SPACE_$IM$L2$E1$SH1$N2P2$SI1$SI1$_SPACE_$IM$SI1$SI1$_SPACE_$PH1$N2P2$SI1$N2P2$_SPACE_$E1$SI1$E1$SH1$E1$_SPACE_$SI1$SH1$_SPACE_$#$E1$SI1$IM$L2$E1$SH1$E1$SH1$E1$N2P2$_SPACE_$N2P2$SI1$SH1$_SPACE_$SI1$E1$WM1$E1$SI1$SI1"
+  },
+  {
+    "id": "awk_006",
+    "filters": {
+      "topic": "language",
+      "subtopic": "grammar",
+      "keywords": [
+        "un",
+        "verbo",
+        "es",
+        "una",
+        "palabra",
+        "que"
+      ],
+      "context": [
+        "educational",
+        "general"
+      ],
+      "language": [
+        "es",
+        "en"
+      ]
+    },
+    "metadata": {
+      "created_at": "2026-04-29",
+      "priority": 1,
+      "language": "es",
+      "type": "definition",
+      "context": "educational"
+    },
+    "encrypted_content": "L2$SI1$_SPACE_$S2$E1$SH1$E1$SI1$_SPACE_$E1$SI1$_SPACE_$L2$SI1$N2P2$_SPACE_$N2P2$N2P2$N2P2$N2P2$E1$SH1$N2P2$_SPACE_$F6$L2$E1$_SPACE_$E1$H0C$N2P2$SH1$E1$SI1$N2P2$_SPACE_$N2P2$IM$IM$SH1$SI1$SI1$_SPACE_$E1$SI1$E1$N2P2$#$SI1$_SPACE_$SI1$_SPACE_$N2P2$SH1$SI1$IM$E1$SI1$SI1$_SPACE_$IM$_SPACE_$SI1$E1$_SPACE_$IM$SI1$SI1$NM$L2$PH1$N2P2$_SPACE_$E1$SI1$_SPACE_$E1$SH1$E1$PH1$N2P2$SI1$SI1$_SPACE_$IM$_SPACE_$PH1$SI1$#$SI1$SI1"
+  },
+  {
+    "id": "awk_007",
+    "filters": {
+      "topic": "history",
+      "subtopic": "latam",
+      "keywords": [
+        "la",
+        "independencia",
+        "de",
+        "mexico",
+        "inicio",
+        "en"
+      ],
+      "context": [
+        "educational",
+        "general"
+      ],
+      "language": [
+        "es",
+        "en"
+      ]
+    },
+    "metadata": {
+      "created_at": "2026-04-29",
+      "priority": 1,
+      "language": "es",
+      "type": "definition",
+      "context": "educational"
+    },
+    "encrypted_content": "N2P2$N2P2$_SPACE_$SH1$SI1$#$E1$N2P2$E1$SI1$#$E1$SI1$IM$SH1$N2P2$_SPACE_$#$E1$_SPACE_$PH1$E1$H0C$SH1$IM$SI1$_SPACE_$SH1$SI1$SH1$IM$SH1$SI1$_SPACE_$E1$SI1$_SPACE_$_SPACE_$IM$SI1$SI1$_SPACE_$E1$N2P2$_SPACE_$PH1$SH1$SH1$E1$SI1$_SPACE_$#$E1$_SPACE_$SH1$SI1$#$E1$N2P2$E1$SI1$#$E1$SI1$IM$SH1$N2P2$_SPACE_$#$E1$_SPACE_$PH1$SH1$PH1$L2$E1$N2P2$_SPACE_$N2P2$SH1$#$N2P2$N2P2$PH1$SI1"
+  },
+  {
+    "id": "awk_008",
+    "filters": {
+      "topic": "technology",
+      "subtopic": "hardware",
+      "keywords": [
+        "una",
+        "computadora",
+        "procesa",
+        "datos",
+        "mediante",
+        "instrucciones"
+      ],
+      "context": [
+        "educational",
+        "general"
+      ],
+      "language": [
+        "es",
+        "en"
+      ]
+    },
+    "metadata": {
+      "created_at": "2026-04-29",
+      "priority": 1,
+      "language": "es",
+      "type": "definition",
+      "context": "educational"
+    },
+    "encrypted_content": "L2$SI1$N2P2$_SPACE_$IM$SI1$PH1$N2P2$L2$E1$N2P2$#$SI1$SH1$N2P2$_SPACE_$N2P2$SH1$SI1$IM$E1$SI1$N2P2$_SPACE_$#$N2P2$E1$SI1$SI1$_SPACE_$PH1$E1$#$SH1$N2P2$SI1$E1$E1$_SPACE_$SH1$SI1$SI1$E1$SH1$L2$IM$IM$SH1$SI1$SI1$E1$SI1$_SPACE_$N2P2$N2P2$PH1$N2P2$IM$E1$SI1$N2P2$#$N2P2$SI1$_SPACE_$E1$SI1$_SPACE_$PH1$E1$PH1$SI1$SH1$SH1$N2P2$_SPACE_$L2$SI1$N2P2$SI1$#$SI1$_SPACE_$L2$SI1$_SPACE_$IM$N2P2$L2"
+  }
+]

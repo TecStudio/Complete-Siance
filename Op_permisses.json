@@ -1,0 +1,38 @@
+{
+    "General_Permisses": {
+      "OPadmim": "X Studios",
+      "ResponsePermise": "Sync",
+      "InputPermise": "Sync"
+    },
+    "Sync_permisses": {
+      "Inputmesangesanalize": true,
+      "OutputMessangescall": true,
+      "SeeJSONfiles": {
+        "Op_permisses.json": true,
+        "APIpermissions.json": false,
+        "Configuration.json": false,
+        "filters.json": true
+      },
+      "APIrequest": true,
+      "ReadProgramfiles": {
+        "server.js": true,
+        "think.py": false,
+        "filter.js": false,
+        "permissions.js": false
+      },
+      "EditProgramFiles": false,
+      "Editfiles": false,
+      "Deletefiles": false,
+      "Createfiles": false
+    },
+    "X_Studios_permisses": {
+      "All": true,
+      "Editfiles": true,
+      "Deletefiles": true,
+      "Createfiles": true,
+      "Adminpanel": true,
+      "Rollbackcontrol": true,
+      "SeeLogs": true,
+      "SeeAPIsrequest": true
+    }
+}
